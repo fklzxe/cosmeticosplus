@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "id": "cosmeticosplus",
+  "version": "${version}",
+  "name": "Cosméticos+",
+  "description": "Alas 3D, auras y capas animadas con HUD personalizable. Abre el menú con la tecla K.",
+  "authors": ["Tú"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": { "client": ["dev.cosmeticosplus.CosmeticosClient"] },
+  "mixins": ["cosmeticosplus.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.15.0",
+    "minecraft": "1.20.1",
+    "java": ">=17",
+    "fabric-api": "*"
+  }
+}
